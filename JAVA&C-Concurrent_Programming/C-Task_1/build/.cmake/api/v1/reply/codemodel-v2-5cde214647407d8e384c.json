@@ -1,0 +1,160 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"jsonFile" : "directory-.-Release-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "common",
+					"jsonFile" : "directory-common-Release-6a5c22a1ee7f2aca6d8e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "common",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				},
+				{
+					"build" : "reference",
+					"jsonFile" : "directory-reference-Release-20b8feb52577ca1ebc53.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "reference",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "nonrecursive",
+					"jsonFile" : "directory-nonrecursive-Release-8193250422291df61e07.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "nonrecursive",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "parallel",
+					"jsonFile" : "directory-parallel-Release-ba0c98acf08f9b5c7e6d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "parallel",
+					"targetIndexes" : 
+					[
+						3
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					],
+					"name" : "multiset",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "err::@bfc844598bd03e848b3c",
+					"jsonFile" : "target-err-Release-9d3c5194fd0a8d9d5931.json",
+					"name" : "err",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "io::@bfc844598bd03e848b3c",
+					"jsonFile" : "target-io-Release-b2affe6158dffed6287f.json",
+					"name" : "io",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "nonrecursive::@456fb8fe10513b3d794c",
+					"jsonFile" : "target-nonrecursive-Release-1427b1068856b651d53a.json",
+					"name" : "nonrecursive",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "parallel::@5194d4003a546ef2877a",
+					"jsonFile" : "target-parallel-Release-35bc42acc91bb853c1f2.json",
+					"name" : "parallel",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "reference::@cd9c8bcc9d98d2d4a4fb",
+					"jsonFile" : "target-reference-Release-0e330f4eadaf3d9ce269.json",
+					"name" : "reference",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/build",
+		"source" : "/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 4
+	}
+}

@@ -1,0 +1,151 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						3,
+						5
+					]
+				},
+				{
+					"build" : "tests",
+					"jsonFile" : "directory-tests-Debug-b01f6abb0ab61427ef3b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tests",
+					"targetIndexes" : 
+					[
+						2,
+						4,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "to_c_io",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "err::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-err-Debug-190760cdb56fa1f3d795.json",
+					"name" : "err",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "executor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-executor-Debug-2657f2967f8bf333111d.json",
+					"name" : "executor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "executor_test::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-executor_test-Debug-979131e29f9f6b3d0936.json",
+					"name" : "executor_test",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "future::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-future-Debug-c87da52a7853e816b68a.json",
+					"name" : "future",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "hard_work_test::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-hard_work_test-Debug-062fe51ff66fd65f0750.json",
+					"name" : "hard_work_test",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mio::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mio-Debug-aa5314288ee5a604f2b5.json",
+					"name" : "mio",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "mio_test::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-mio_test-Debug-4ca187e3ea3c84386dc9.json",
+					"name" : "mio_test",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_utils::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_utils-Debug-80c68e4b6265e5dfe46b.json",
+					"name" : "test_utils",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "then_test::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-then_test-Debug-2c72e314c4dad11105b4.json",
+					"name" : "then_test",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build",
+		"source" : "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 4
+	}
+}

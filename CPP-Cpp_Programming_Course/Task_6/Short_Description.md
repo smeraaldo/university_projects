@@ -1,0 +1,7 @@
+# Introduction
+The C++20 standard introduced modules to the C++ language. Although their implementation in available compilers is incomplete and experimental in some respects, we suggest familiarizing yourself with this new language extension. The goal of this assignment is to learn:
+- the basics of using modules in C++,
+- the object-oriented programming paradigm in C++.
+
+# Moles
+Text moths feed on characters with ASCII codes from 33 to 126 inclusive. After a character is eaten by a moth, it turns into an inedible space – ASCII code 32. A moth's attribute is its vitality, which is a non-negative integer. A moth's activity consists of moving a given number of characters and then attempting to eat the character. For each character it moves, it loses 10 units of vitality. If the moth's vitality is too low to move to its target position, it loses the remaining vitality when it attempts to leave its current position. As a result, it remains in place and ceases to function. The mole increases its vitality by the ASCII code value of the character it ate or decreases its vitality by the ASCII code value of the inedible space, but no more than zero. Moles treat text as if it were cyclically looped, meaning that when they reach the end of the text, they begin moving through it from the beginning. There are several types of moles, differing in the type of characters they eat and the way they move.

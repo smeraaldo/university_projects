@@ -1,0 +1,52 @@
+[
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build",
+  "command": "/usr/bin/gcc-11  -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/include -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src -g -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wuninitialized -Wmissing-field-initializers -fsanitize=address -g -std=gnu11 -o CMakeFiles/err.dir/src/err.c.o -c /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src/err.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src/err.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build",
+  "command": "/usr/bin/gcc-11  -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/include -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src -g -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wuninitialized -Wmissing-field-initializers -fsanitize=address -g -std=gnu11 -o CMakeFiles/mio.dir/src/mio.c.o -c /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src/mio.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src/mio.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build",
+  "command": "/usr/bin/gcc-11  -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/include -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src -g -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wuninitialized -Wmissing-field-initializers -fsanitize=address -g -std=gnu11 -o CMakeFiles/future.dir/src/future_combinators.c.o -c /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src/future_combinators.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src/future_combinators.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build",
+  "command": "/usr/bin/gcc-11  -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/include -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src -g -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wuninitialized -Wmissing-field-initializers -fsanitize=address -g -std=gnu11 -o CMakeFiles/future.dir/src/future_examples.c.o -c /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src/future_examples.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src/future_examples.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build",
+  "command": "/usr/bin/gcc-11  -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/include -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src -g -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wuninitialized -Wmissing-field-initializers -fsanitize=address -g -std=gnu11 -o CMakeFiles/executor.dir/src/executor.c.o -c /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src/executor.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src/executor.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests",
+  "command": "/usr/bin/gcc-11  -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/include -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src -g -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wuninitialized -Wmissing-field-initializers -fsanitize=address -g -std=gnu11 -o CMakeFiles/test_utils.dir/utils.c.o -c /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/tests/utils.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/tests/utils.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests",
+  "command": "/usr/bin/gcc-11  -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/include -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src -g -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wuninitialized -Wmissing-field-initializers -fsanitize=address -g -std=gnu11 -o CMakeFiles/executor_test.dir/executor_test.c.o -c /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/tests/executor_test.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/tests/executor_test.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests",
+  "command": "/usr/bin/gcc-11  -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/include -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src -g -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wuninitialized -Wmissing-field-initializers -fsanitize=address -g -std=gnu11 -o CMakeFiles/hard_work_test.dir/hard_work_test.c.o -c /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/tests/hard_work_test.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/tests/hard_work_test.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests",
+  "command": "/usr/bin/gcc-11  -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/include -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src -g -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wuninitialized -Wmissing-field-initializers -fsanitize=address -g -std=gnu11 -o CMakeFiles/mio_test.dir/mio_test.c.o -c /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/tests/mio_test.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/tests/mio_test.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests",
+  "command": "/usr/bin/gcc-11  -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/include -I/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/src -g -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wuninitialized -Wmissing-field-initializers -fsanitize=address -g -std=gnu11 -o CMakeFiles/then_test.dir/then_test.c.o -c /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/tests/then_test.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/tests/then_test.c"
+}
+]

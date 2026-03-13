@@ -1,0 +1,302 @@
+Start testing: Feb 11 21:15 CET
+----------------------------------------------------------
+1/4 Testing: ExecutorTest
+1/4 Test: ExecutorTest
+Command: "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests/executor_test"
+Directory: /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests
+"ExecutorTest" start time: Feb 11 21:15 CET
+Output:
+----------------------------------------------------------
+ApplyFuture 0x7ffd97f67770 progress. Arg=0x2a
+Result: 43
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ExecutorTest" end time: Feb 11 21:15 CET
+"ExecutorTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: HardWorkTest
+2/4 Test: HardWorkTest
+Command: "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests/hard_work_test"
+Directory: /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests
+"HardWorkTest" start time: Feb 11 21:15 CET
+Output:
+----------------------------------------------------------
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+Mio (0x603000000040) polling
+Registered count: 0 
+[H[2Jpercentage_done =  2% at 21:15:41
+[H[2Jpercentage_done =  4% at 21:15:41
+[H[2Jpercentage_done =  6% at 21:15:41
+[H[2Jpercentage_done =  8% at 21:15:41
+[H[2Jpercentage_done = 10% at 21:15:41
+[H[2Jpercentage_done = 12% at 21:15:41
+[H[2Jpercentage_done = 14% at 21:15:42
+[H[2Jpercentage_done = 16% at 21:15:42
+[H[2Jpercentage_done = 18% at 21:15:42
+[H[2Jpercentage_done = 20% at 21:15:42
+[H[2Jpercentage_done = 22% at 21:15:42
+[H[2Jpercentage_done = 24% at 21:15:42
+[H[2Jpercentage_done = 26% at 21:15:42
+[H[2Jpercentage_done = 28% at 21:15:42
+[H[2Jpercentage_done = 30% at 21:15:42
+[H[2Jpercentage_done = 32% at 21:15:43
+[H[2Jpercentage_done = 34% at 21:15:43
+[H[2Jpercentage_done = 36% at 21:15:43
+[H[2Jpercentage_done = 38% at 21:15:43
+[H[2Jpercentage_done = 40% at 21:15:43
+[H[2Jpercentage_done = 42% at 21:15:43
+[H[2Jpercentage_done = 44% at 21:15:43
+[H[2Jpercentage_done = 46% at 21:15:43
+[H[2Jpercentage_done = 48% at 21:15:43
+[H[2Jpercentage_done = 50% at 21:15:44
+[H[2Jpercentage_done = 52% at 21:15:44
+[H[2Jpercentage_done = 54% at 21:15:44
+[H[2Jpercentage_done = 56% at 21:15:44
+[H[2Jpercentage_done = 58% at 21:15:44
+[H[2Jpercentage_done = 60% at 21:15:44
+[H[2Jpercentage_done = 62% at 21:15:44
+[H[2Jpercentage_done = 64% at 21:15:44
+[H[2Jpercentage_done = 66% at 21:15:44
+[H[2Jpercentage_done = 68% at 21:15:44
+[H[2Jpercentage_done = 70% at 21:15:45
+[H[2Jpercentage_done = 72% at 21:15:45
+[H[2Jpercentage_done = 74% at 21:15:45
+[H[2Jpercentage_done = 76% at 21:15:45
+[H[2Jpercentage_done = 78% at 21:15:45
+[H[2Jpercentage_done = 80% at 21:15:45
+[H[2Jpercentage_done = 82% at 21:15:45
+[H[2Jpercentage_done = 84% at 21:15:46
+[H[2Jpercentage_done = 86% at 21:15:46
+[H[2Jpercentage_done = 88% at 21:15:46
+[H[2Jpercentage_done = 90% at 21:15:46
+[H[2Jpercentage_done = 92% at 21:15:46
+[H[2Jpercentage_done = 94% at 21:15:46
+[H[2Jpercentage_done = 96% at 21:15:46
+[H[2Jpercentage_done = 98% at 21:15:46
+[H[2Jpercentage_done = 100% at 21:15:46
+<end of output>
+Test time =   5.56 sec
+----------------------------------------------------------
+Test Passed.
+"HardWorkTest" end time: Feb 11 21:15 CET
+"HardWorkTest" time elapsed: 00:00:05
+----------------------------------------------------------
+
+3/4 Testing: MioTest
+3/4 Test: MioTest
+Command: "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests/mio_test"
+Directory: /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests
+"MioTest" start time: Feb 11 21:15 CET
+Output:
+----------------------------------------------------------
+Will write message='AAABBBCCCD' 
+Will write message='AAABBBCCCD' 
+PipeReadFuture 0x7ffd8415e0f0 progress. read_so_far=0, n=11
+PipeReadFuture 0x7ffd8415e0f0: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 4 with PipeReadFuture 0x7ffd8415e160 progress. read_so_far=0, n=11
+PipeReadFuture 0x7ffd8415e160: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 5 with Mio (0x603000000040) polling
+Registered count: 2 
+PipeReadFuture 0x7ffd8415e0f0 progress. read_so_far=0, n=11
+PipeReadFuture 0x7ffd8415e0f0: read 3, errno Success
+PipeReadFuture 0x7ffd8415e0f0: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 4 with Mio (0x603000000040) polling
+Registered count: 2 
+PipeReadFuture 0x7ffd8415e160 progress. read_so_far=0, n=11
+PipeReadFuture 0x7ffd8415e160: read 3, errno Success
+PipeReadFuture 0x7ffd8415e160: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 5 with Mio (0x603000000040) polling
+Registered count: 2 
+PipeReadFuture 0x7ffd8415e160 progress. read_so_far=3, n=11
+PipeReadFuture 0x7ffd8415e160: read 3, errno Success
+PipeReadFuture 0x7ffd8415e160: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 5 with Mio (0x603000000040) polling
+Registered count: 2 
+PipeReadFuture 0x7ffd8415e0f0 progress. read_so_far=3, n=11
+PipeReadFuture 0x7ffd8415e0f0: read 3, errno Success
+PipeReadFuture 0x7ffd8415e0f0: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 4 with Mio (0x603000000040) polling
+Registered count: 2 
+PipeReadFuture 0x7ffd8415e160 progress. read_so_far=6, n=11
+PipeReadFuture 0x7ffd8415e160: read 3, errno Success
+PipeReadFuture 0x7ffd8415e160: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 5 with Mio (0x603000000040) polling
+Registered count: 2 
+PipeReadFuture 0x7ffd8415e0f0 progress. read_so_far=6, n=11
+PipeReadFuture 0x7ffd8415e0f0: read 3, errno Success
+PipeReadFuture 0x7ffd8415e0f0: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 4 with Mio (0x603000000040) polling
+Registered count: 2 
+PipeReadFuture 0x7ffd8415e160 progress. read_so_far=9, n=11
+PipeReadFuture 0x7ffd8415e160: read 2, errno Success
+Unregistering (from Mio = 0x603000000040) fd = 5
+Mio (0x603000000040) polling
+Registered count: 1 
+PipeReadFuture 0x7ffd8415e0f0 progress. read_so_far=9, n=11
+PipeReadFuture 0x7ffd8415e0f0: read 2, errno Success
+Unregistering (from Mio = 0x603000000040) fd = 4
+Elapsed time: 4.008698 seconds
+<end of output>
+Test time =   4.03 sec
+----------------------------------------------------------
+Test Passed.
+"MioTest" end time: Feb 11 21:15 CET
+"MioTest" time elapsed: 00:00:04
+----------------------------------------------------------
+
+4/4 Testing: ThenTest
+4/4 Test: ThenTest
+Command: "/home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests/then_test"
+Directory: /home/students/inf/b/bv466466/PW/Zadanie3/bv466466/build/tests
+"ThenTest" start time: Feb 11 21:15 CET
+Output:
+----------------------------------------------------------
+Will write message='aaabbbcccd
+' 
+Will write message='aaabbbcccd
+' 
+PipeReadFuture 0x7ffe5b787fc0 progress. read_so_far=0, n=1000
+PipeReadFuture 0x7ffe5b787fc0: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 6 with PipeReadFuture 0x7ffe5b787ee0 progress. read_so_far=0, n=12
+PipeReadFuture 0x7ffe5b787ee0: read 12, errno Success
+Unregistering (from Mio = 0x603000000040) fd = 5
+ApplyFuture 0x7ffe5b787cc0 progress. Arg=0x7ffe5b787be0
+capitalize received string at: 0x7ffe5b787be0
+capitalize received string of length 11
+PipeWriteFuture 0x7ffe5b787f50 progress. written_so_far=0, n=12
+AAABBBCCCD
+
+PipeReadFuture 0x7ffe5b787f50: write 12, errno Success
+Unregistering (from Mio = 0x603000000040) fd = 1
+Mio (0x603000000040) polling
+Registered count: 1 
+PipeReadFuture 0x7ffe5b787fc0 progress. read_so_far=0, n=1000
+PipeReadFuture 0x7ffe5b787fc0: read 3, errno Success
+PipeReadFuture 0x7ffe5b787fc0: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 6 with Mio (0x603000000040) polling
+Registered count: 1 
+PipeReadFuture 0x7ffe5b787fc0 progress. read_so_far=3, n=1000
+PipeReadFuture 0x7ffe5b787fc0: read 3, errno Success
+PipeReadFuture 0x7ffe5b787fc0: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 6 with Mio (0x603000000040) polling
+Registered count: 1 
+PipeReadFuture 0x7ffe5b787fc0 progress. read_so_far=6, n=1000
+PipeReadFuture 0x7ffe5b787fc0: read 3, errno Success
+PipeReadFuture 0x7ffe5b787fc0: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 6 with Mio (0x603000000040) polling
+Registered count: 1 
+PipeReadFuture 0x7ffe5b787fc0 progress. read_so_far=9, n=1000
+PipeReadFuture 0x7ffe5b787fc0: read 3, errno Success
+PipeReadFuture 0x7ffe5b787fc0: read -1, errno Resource temporarily unavailable
+Registering (in Mio = 0x603000000040) fd = 6 with Mio (0x603000000040) polling
+Registered count: 1 
+PipeReadFuture 0x7ffe5b787fc0 progress. read_so_far=12, n=1000
+PipeReadFuture 0x7ffe5b787fc0: read 0, errno Success
+Unregistering (from Mio = 0x603000000040) fd = 6
+<end of output>
+Test time =   2.01 sec
+----------------------------------------------------------
+Test Passed.
+"ThenTest" end time: Feb 11 21:15 CET
+"ThenTest" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Feb 11 21:15 CET

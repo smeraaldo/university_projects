@@ -1,0 +1,1 @@
+/usr/bin/gcc-11 -g -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wuninitialized -Wmissing-field-initializers -fsanitize=address -g CMakeFiles/executor_test.dir/executor_test.c.o -o executor_test  ../libexecutor.a ../libmio.a ../libfuture.a ../libmio.a ../liberr.a 

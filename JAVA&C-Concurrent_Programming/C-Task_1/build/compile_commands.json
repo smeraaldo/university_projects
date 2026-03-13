@@ -1,0 +1,27 @@
+[
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/build/common",
+  "command": "/usr/bin/gcc  -I/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466 -O3 -DNDEBUG -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wno-uninitialized -Wno-unused-function -Werror -pthread -march=native -O3 -std=gnu17 -o CMakeFiles/err.dir/err.c.o -c /home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/common/err.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/common/err.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/build/common",
+  "command": "/usr/bin/gcc  -I/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466 -O3 -DNDEBUG -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wno-uninitialized -Wno-unused-function -Werror -pthread -march=native -O3 -std=gnu17 -o CMakeFiles/io.dir/io.c.o -c /home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/common/io.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/common/io.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/build/reference",
+  "command": "/usr/bin/gcc  -I/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466 -O3 -DNDEBUG -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wno-uninitialized -Wno-unused-function -Werror -pthread -march=native -O3 -std=gnu17 -o CMakeFiles/reference.dir/main.c.o -c /home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/reference/main.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/reference/main.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/build/nonrecursive",
+  "command": "/usr/bin/gcc  -I/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466 -O3 -DNDEBUG -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wno-uninitialized -Wno-unused-function -Werror -pthread -march=native -O3 -std=gnu17 -o CMakeFiles/nonrecursive.dir/main.c.o -c /home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/nonrecursive/main.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/nonrecursive/main.c"
+},
+{
+  "directory": "/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/build/parallel",
+  "command": "/usr/bin/gcc  -I/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466 -O3 -DNDEBUG -Wall -Wextra -Wno-sign-compare -Wno-unused-parameter -Wno-uninitialized -Wno-unused-function -Werror -pthread -march=native -O3 -std=gnu17 -o CMakeFiles/parallel.dir/main.c.o -c /home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/parallel/main.c",
+  "file": "/home/students/inf/b/bv466466/PW/Zadanie_C/bv466466/parallel/main.c"
+}
+]
